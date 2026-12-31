@@ -6,7 +6,7 @@
   <title>Chính Sách Quyền Riêng Tư — Tinh Hoa Mệnh Lý (com.tinhhoamenhly.app)</title>
   <meta name="description" content="Chính sách Quyền riêng tư và Miễn trừ trách nhiệm văn hóa của ứng dụng Tinh Hoa Mệnh Lý (com.tinhhoamenhly.app) — phát triển bởi CraftbugVN." />
   <meta name="theme-color" content="#080c14" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='20' stroke='%23a78bfa' stroke-width='4' fill='none'/%3E%3Cpath d='M32 12a10 10 0 0 0 0 20 10 10 0 0 1 0 20' stroke='%23f5b451' stroke-width='4' fill='none'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="https://craftbugvn.io.vn/assets/icon-tinhhoamenhly.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -219,15 +219,20 @@
       margin-bottom: 22px;
     }
     .app-icon {
-      width: 62px;
-      height: 62px;
+      width: 66px;
+      height: 66px;
       border-radius: 17px;
-      display: grid;
-      place-items: center;
+      overflow: hidden;
       flex-shrink: 0;
-      background: linear-gradient(135deg, rgba(167, 139, 250, 0.24) 0%, rgba(245, 180, 81, 0.2) 100%);
       border: 1px solid rgba(167, 139, 250, 0.45);
-      color: var(--accent);
+      box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.5);
+      background: var(--bg-elevated);
+    }
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     .eyebrow {
       display: inline-flex;
@@ -435,13 +440,8 @@
     <div id="content-vi">
       <section class="hero-card">
         <div class="hero-top">
-          <div class="app-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M12 3a4.5 4.5 0 0 0 0 9 4.5 4.5 0 0 1 0 9"/>
-              <circle cx="12" cy="7.5" r="1.1" fill="currentColor" stroke="none"/>
-              <circle cx="12" cy="16.5" r="1.1" fill="currentColor" stroke="none"/>
-            </svg>
+          <div class="app-icon">
+            <img src="https://craftbugvn.io.vn/assets/icon-tinhhoamenhly.png" alt="Logo Tinh Hoa Mệnh Lý" width="66" height="66" />
           </div>
           <div>
             <div class="eyebrow">Chính sách Quyền riêng tư &amp; Miễn trừ Tham khảo</div>
@@ -545,13 +545,8 @@
     <div id="content-en" class="hidden">
       <section class="hero-card">
         <div class="hero-top">
-          <div class="app-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M12 3a4.5 4.5 0 0 0 0 9 4.5 4.5 0 0 1 0 9"/>
-              <circle cx="12" cy="7.5" r="1.1" fill="currentColor" stroke="none"/>
-              <circle cx="12" cy="16.5" r="1.1" fill="currentColor" stroke="none"/>
-            </svg>
+          <div class="app-icon">
+            <img src="https://craftbugvn.io.vn/assets/icon-tinhhoamenhly.png" alt="Logo Tinh Hoa Mệnh Lý" width="66" height="66" />
           </div>
           <div>
             <div class="eyebrow">Official Google Play Privacy Policy &amp; Cultural Disclaimer</div>
